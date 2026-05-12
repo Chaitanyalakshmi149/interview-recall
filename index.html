@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Interview Question Saver</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Interview Question Saver</h1>
+
+    <!-- FORM -->
+
+    <form id="question-form">
+
+      <input
+        type="text"
+        id="question"
+        placeholder="Enter interview question"
+        required
+      />
+
+      <textarea
+        id="answer"
+        placeholder="Enter answer"
+        required
+      ></textarea>
+
+      <select id="topic">
+
+        <option value="JavaScript">
+          JavaScript
+        </option>
+
+        <option value="React">
+          React
+        </option>
+
+        <option value="HTML">
+          HTML
+        </option>
+
+        <option value="CSS">
+          CSS
+        </option>
+
+      </select>
+
+      <button type="submit">
+        Save Question
+      </button>
+
+    </form>
+
+    <!-- SEARCH -->
+
+    <input
+      type="text"
+      id="search"
+      placeholder="Search questions..."
+    />
+
+    <!-- FILTER -->
+
+    <select id="filter-topic">
+
+      <option value="All">
+        All Topics
+      </option>
+
+      <option value="JavaScript">
+        JavaScript
+      </option>
+
+      <option value="React">
+        React
+      </option>
+
+      <option value="HTML">
+        HTML
+      </option>
+
+      <option value="CSS">
+        CSS
+      </option>
+
+    </select>
+
+    <!-- QUESTION LIST -->
+
+    <div id="question-list"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

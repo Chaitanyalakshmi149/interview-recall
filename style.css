@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background-color: #f4f4f4;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 700px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+textarea,
+select,
+button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+textarea {
+  height: 100px;
+}
+
+button {
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#search {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.question-card {
+  background-color: #eeeeee;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+.question-card h3 {
+  margin-bottom: 10px;
+}
+
+.question-card p {
+  margin-bottom: 10px;
+}
+
+.topic {
+  color: blue;
+  font-weight: bold;
+}
+
+.edit-btn {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 8px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
